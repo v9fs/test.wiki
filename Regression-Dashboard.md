@@ -1,6 +1,6 @@
 # v9fs regression dashboard
 
-Last tip: `v7.2` — [`kernel-latest`](https://github.com/v9fs/test/releases/tag/kernel-latest) / [`kernel-latest`](https://github.com/v9fs/test/releases/tag/kernel-latest) — [run](https://github.com/v9fs/test/actions/runs/32891479064)
+Last tip: `v7.2` — [`kernel-latest`](https://github.com/v9fs/test/releases/tag/kernel-latest) / [`kernel-latest`](https://github.com/v9fs/test/releases/tag/kernel-latest) — [run](https://github.com/v9fs/test/actions/runs/32891486902)
 
 | Suite | Status | vs previous tip (`v7.2`) | Notes |
 | --- | --- | --- | --- |
@@ -11,4 +11,4 @@ Last tip: `v7.2` — [`kernel-latest`](https://github.com/v9fs/test/releases/tag
 | qemu-9p2000.L | pass | — |  |
 | smoke | pass | — |  |
 
-Updated: 2026-08-25T20:27:57Z
+Updated: 2026-08-25T20:28:01Z
