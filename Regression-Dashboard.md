@@ -1,14 +1,14 @@
 # v9fs regression dashboard
 
-Last tip: `upstream` — [`kernel-main`](https://github.com/v9fs/test/releases/tag/kernel-main) / [`kernel-latest`](https://github.com/v9fs/test/releases/tag/kernel-latest) — [run](https://github.com/v9fs/test/actions/runs/40416407187)
+Last tip: `upstream` — [`kernel-main`](https://github.com/v9fs/test/releases/tag/kernel-main) / [`kernel-latest`](https://github.com/v9fs/test/releases/tag/kernel-latest) — [run](https://github.com/v9fs/test/actions/runs/40596164955)
 
 | Suite | Status | vs previous tip (`v7.3`) | Notes |
 | --- | --- | --- | --- |
 | dbench | pass | — | klog bugs=0 warns=0 |
 | diod-regression | pass | — | klog bugs=0 warns=0 |
-| fsx | pass | — | klog FAIL klog bugs=0 warns=1 |
+| fsx | pass | — | klog bugs=0 warns=0 |
 | postmark | pass | — | klog bugs=0 warns=0 |
 | qemu-9p2000.L | pass | — | klog bugs=0 warns=0 |
 | smoke | pass | — | klog bugs=0 warns=0 |
 
-Updated: 2026-10-26T23:12:03Z
+Updated: 2026-10-27T22:50:15Z
